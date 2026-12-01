@@ -8,6 +8,6 @@
     "dev": "node --env-file=.env --watch server.js"
   },
   "dependencies": {
-    "nodemailer": "^6.9.16"
+    "nodemailer": "^10.6.1"
   }
 }
